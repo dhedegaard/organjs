@@ -10,7 +10,7 @@ A browser organ: Vite + React 19 + TypeScript, Web Audio additive synthesis, no 
 - `npm test` — Vitest (jsdom). `npm run test:watch` for watch mode
 - `npm run build` — typecheck + production build
 
-Run typecheck, lint and test before claiming work is done.
+Run typecheck, lint and test before claiming work is done. CI (`.github/workflows/ci.yml`) runs typecheck, lint, test and build on pushes to `main` and PRs.
 
 ## Layout
 
