@@ -1,6 +1,9 @@
 {
   "name": "organjs",
   "private": true,
+  "engines": {
+    "node": "26"
+  },
   "version": "0.0.0",
   "type": "module",
   "scripts": {
